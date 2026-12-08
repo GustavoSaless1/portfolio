@@ -4,6 +4,8 @@ Portfólio de Gustavo Sales para apresentar projetos de criação de sites e exp
 
 **[Acessar o site](https://gustavosales.com/)**
 
+[![Prévia da página inicial do portfólio com a vitrine de projetos](docs/previa-portfolio.png)](https://gustavosales.com/)
+
 ## O que tem no site
 
 - Vitrine de projetos com Studio Gabi Sales e Jet Car Oficina Mecânica.
