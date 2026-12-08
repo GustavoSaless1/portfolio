@@ -56,7 +56,6 @@ document.querySelector('#restart-chat').addEventListener('click', startChat);
 startChat();
 
 // Configure com código do país + DDD + número, somente dígitos.
-// Contato do portfólio confirmado por Gustavo.
 const WHATSAPP_NUMBER = '5511949847074';
 // O link em <noscript> e o endereço inicial do botão flutuante também ficam no HTML.
 function whatsappUrl(message) {
@@ -151,9 +150,8 @@ document.addEventListener('visibilitychange', updateRotation);
 projectSwitcher.hidden = false;
 updateRotation();
 
-// Preencha apenas com os endereços públicos confirmados por Gustavo.
-const GITHUB_URL = '';
-const LINKEDIN_URL = '';
+const GITHUB_URL = 'https://github.com/GustavoSaless1';
+const LINKEDIN_URL = 'https://www.linkedin.com/in/gustavo-sales-a25662257/';
 
 function mostrarPerfil(nome, endereco) {
   if (!endereco.startsWith('https://')) return;
